@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" width="880" height="320" role="img" aria-label="Architecture diagram showing HTML, CSS variables, and JavaScript working together">
+  <defs>
+    <style>
+      .bg { fill: #DFDFDF; }
+      .panel { fill: #111111; }
+      .panel-light { fill: #F4F4F4; stroke: #CCCCCC; stroke-width: 1; }
+      .heading { font-family: 'Raleway', 'Segoe UI', system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #006699; letter-spacing: 0.8px; }
+      .code { font-family: 'JetBrains Mono', 'Fira Code', monospace; font-size: 12px; fill: #E5E7EB; }
+      .code-accent { font-family: 'JetBrains Mono', 'Fira Code', monospace; font-size: 12px; fill: #38BDF8; }
+      .code-str { font-family: 'JetBrains Mono', 'Fira Code', monospace; font-size: 12px; fill: #86EFAC; }
+      .arrow { stroke: #006699; stroke-width: 3; fill: none; stroke-linecap: round; }
+      .arrow-head { fill: #006699; }
+      .track { fill: #111111; }
+      .fill { fill: #006699; }
+      .bar-text { font-family: 'Raleway', 'Segoe UI', system-ui, sans-serif; font-size: 14px; font-weight: 500; fill: #FFFFFF; }
+      .caption { font-family: 'Raleway', 'Segoe UI', system-ui, sans-serif; font-size: 12px; fill: #444444; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="880" height="320" rx="14" />
+
+  <!-- Step 1: HTML -->
+  <rect class="panel" x="28" y="34" width="252" height="170" rx="10" />
+  <text class="heading" x="46" y="60">1. SINGLE DIV MARKUP</text>
+  <text class="code" x="46" y="92">&lt;div</text>
+  <text class="code-accent" x="58" y="114">class=<tspan class="code-str">"progress-bar"</tspan></text>
+  <text class="code-accent" x="58" y="136">style=<tspan class="code-str">"--width: 0"</tspan></text>
+  <text class="code-accent" x="58" y="158">data-label=<tspan class="code-str">"Loading..."</tspan></text>
+  <text class="code" x="46" y="180">&gt;&lt;/div&gt;</text>
+
+  <!-- Arrow 1 -->
+  <line class="arrow" x1="290" y1="119" x2="318" y2="119" />
+  <polygon class="arrow-head" points="318,113 330,119 318,125" />
+
+  <!-- Step 2: CSS + JS -->
+  <rect class="panel" x="336" y="34" width="268" height="170" rx="10" />
+  <text class="heading" x="354" y="60">2. CSS VARIABLE + JS TICK</text>
+  <text class="code" x="354" y="92">.progress-bar::before {</text>
+  <text class="code-accent" x="366" y="114">content: <tspan class="code-str">attr(data-label)</tspan>;</text>
+  <text class="code-accent" x="366" y="136">width: <tspan class="code-str">calc(var(--width) * 1%)</tspan>;</text>
+  <text class="code" x="354" y="158">}</text>
+  <text class="code-str" x="354" y="184">// script.js: +0.1 every 5ms</text>
+
+  <!-- Arrow 2 -->
+  <line class="arrow" x1="614" y1="119" x2="642" y2="119" />
+  <polygon class="arrow-head" points="642,113 654,119 642,125" />
+
+  <!-- Step 3: Rendered Result -->
+  <rect class="panel-light" x="660" y="34" width="192" height="170" rx="10" />
+  <text class="heading" x="678" y="60">3. RENDERED UI</text>
+  <rect class="track" x="676" y="100" width="160" height="40" rx="20" />
+  <rect class="fill" x="682" y="106" width="106" height="28" rx="14" />
+  <text class="bar-text" x="695" y="125">Loading...</text>
+  <text class="caption" x="678" y="168">Zero extra DOM nodes.</text>
+  <text class="caption" x="678" y="185">Pure CSS pseudo-element.</text>
+
+  <!-- Bottom Selling Strip -->
+  <rect class="panel-light" x="28" y="226" width="824" height="62" rx="10" />
+  <text class="heading" x="52" y="253">WHY DEVELOPERS LOVE IT</text>
+  <text class="caption" x="52" y="273">0 Frontend Dependencies   •   1 HTML Element   •   CSS-Clamped Boundaries   •   Custom Labels via HTML   •   Express-Ready</text>
+</svg>
